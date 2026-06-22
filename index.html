@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mecânica Monteavaro: oficina mecânica em São José com diagnóstico responsável, transparência e atendimento pelo WhatsApp."
+    />
+    <title>Mecânica Monteavaro | Mecânica automotiva</title>
+    <link rel="icon" href="assets/logo-monteavaro.png" />
+    <link rel="preload" href="assets/home-1.webp" as="image" />
+    <link rel="preload" href="assets/wilson-boneco.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--
+      EDITE AQUI QUANDO PRECISAR:
+      - Dados de WhatsApp, Instagram, endereço e Google Maps: script.js
+      - Fotos e textos do carrossel inicial: blocos .home-slide abaixo
+      - Serviços, dúvidas e avaliações: páginas internas abaixo
+      - Cores gerais: variáveis :root no styles.css
+    -->
+
+    <svg aria-hidden="true" class="icon-sprite">
+      <symbol id="icon-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14" />
+        <path d="m13 6 6 6-6 6" />
+      </symbol>
+      <symbol id="icon-battery" viewBox="0 0 24 24">
+        <rect x="3" y="7" width="16" height="10" rx="2" />
+        <path d="M21 11v2" />
+        <path d="M8 12h3" />
+        <path d="M9.5 10.5v3" />
+        <path d="M14 12h2" />
+      </symbol>
+      <symbol id="icon-brake" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="7" />
+        <circle cx="12" cy="12" r="2.8" />
+        <path d="M4 5a10 10 0 0 0 0 14" />
+        <path d="M20 5a10 10 0 0 1 0 14" />
+      </symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="16" rx="2" />
+        <path d="M16 3v4" />
+        <path d="M8 3v4" />
+        <path d="M3 10h18" />
+      </symbol>
+      <symbol id="icon-card" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="M3 10h18" />
+        <path d="M7 15h3" />
+      </symbol>
+      <symbol id="icon-car" viewBox="0 0 24 24">
+        <path d="M5 12 7.2 6.8A3 3 0 0 1 10 5h4a3 3 0 0 1 2.8 1.8L19 12" />
+        <path d="M4 12h16v6H4z" />
+        <circle cx="7" cy="18" r="2" />
+        <circle cx="17" cy="18" r="2" />
+      </symbol>
+      <symbol id="icon-cooling" viewBox="0 0 24 24">
+        <path d="M12 3v18" />
+        <path d="m6 7 12 10" />
+        <path d="m18 7-12 10" />
+        <circle cx="12" cy="12" r="3" />
+      </symbol>
+      <symbol id="icon-diagnostic" viewBox="0 0 24 24">
+        <rect x="4" y="5" width="16" height="11" rx="2" />
+        <path d="M8 20h8" />
+        <path d="M12 16v4" />
+        <path d="m8 11 2 2 4-5 2 3" />
+      </symbol>
+      <symbol id="icon-engine" viewBox="0 0 24 24">
+        <path d="M8 7h7l3 3h3v7h-4l-2 3H8l-3-3V9h3z" />
+        <path d="M9 4h5" />
+        <path d="M11.5 4v3" />
+        <path d="M3 12H1" />
+      </symbol>
+      <symbol id="icon-filter" viewBox="0 0 24 24">
+        <path d="M4 5h16l-6 7v5l-4 2v-7z" />
+      </symbol>
+      <symbol id="icon-location" viewBox="0 0 24 24">
+        <path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11Z" />
+        <circle cx="12" cy="10" r="2.5" />
+      </symbol>
+      <symbol id="icon-oil" viewBox="0 0 24 24">
+        <path d="M4 14 9 9h6l5 5v4H4z" />
+        <path d="M9 9V5h5l2 2" />
+        <path d="M20 10c1.5 1.4 2 2.4 2 3.5A2.5 2.5 0 0 1 19.5 16" />
+      </symbol>
+      <symbol id="icon-payment" viewBox="0 0 24 24">
+        <path d="M12 3 3 8l9 5 9-5z" />
+        <path d="m3 12 9 5 9-5" />
+        <path d="m3 16 9 5 9-5" />
+      </symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24">
+        <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" />
+      </symbol>
+      <symbol id="icon-shield" viewBox="0 0 24 24">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+        <path d="m9 12 2 2 4-5" />
+      </symbol>
+      <symbol id="icon-suspension" viewBox="0 0 24 24">
+        <path d="M7 4v16" />
+        <path d="M17 4v16" />
+        <path d="M7 7h10" />
+        <path d="M7 17h10" />
+        <path d="M10 10h4" />
+        <path d="M10 14h4" />
+      </symbol>
+      <symbol id="icon-trip" viewBox="0 0 24 24">
+        <path d="M4 17h16" />
+        <path d="M6 17 9 7h6l3 10" />
+        <path d="M8 12h8" />
+        <path d="M12 7V4" />
+      </symbol>
+      <symbol id="icon-wrench" viewBox="0 0 24 24">
+        <path d="M14.7 6.3a4.5 4.5 0 0 0 5 5L10.3 20.7a2.1 2.1 0 0 1-3-3l9.4-9.4a4.5 4.5 0 0 0-5-5l2.1 2.1z" />
+      </symbol>
+    </svg>
+
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Navegação principal">
+        <a href="#inicio" class="brand" data-nav-link="inicio" aria-label="Ir para a página inicial">
+          <span class="brand-wordmark">
+            <strong>MONTEAVARO</strong>
+            <small>MECÂNICA AUTOMOTIVA</small>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" data-nav-panel>
+          <div class="nav-links">
+            <a href="#inicio" data-nav-link="inicio">Início</a>
+            <a href="#servicos" data-nav-link="servicos">Serviços</a>
+            <a href="#avaliacoes" data-nav-link="avaliacoes">Avaliações</a>
+            <a href="#sobre" data-nav-link="sobre">Sobre</a>
+            <a href="#duvidas" data-nav-link="duvidas">Dúvida</a>
+            <a href="#contato" data-nav-link="contato">Contato</a>
+          </div>
+          <a class="btn btn-red btn-whatsapp" href="#" data-whatsapp>
+            <svg><use href="#icon-phone"></use></svg>
+            Chamar no WhatsApp
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-view home-page is-active" id="page-inicio" data-page="inicio" aria-label="Página inicial">
+        <div class="home-carousel" data-home-carousel>
+          <article class="home-slide is-active" style="--bg: url('assets/home-1.webp')">
+            <div class="slide-shade"></div>
+            <div class="shell slide-content">
+              <span class="eyebrow">Seu carro em boas mãos</span>
+              <h1>Cuidado automotivo com confiança, experiência e transparência.</h1>
+              <p>
+                Na Mecânica Monteavaro, cada serviço é feito com atenção aos detalhes,
+                diagnóstico responsável e compromisso com a segurança do seu veículo.
+              </p>
+              <div class="button-row">
+                <a class="btn btn-red" href="#" data-whatsapp>
+                  <svg><use href="#icon-calendar"></use></svg>
+                  Agendar atendimento
+                </a>
+                <a class="btn btn-light" href="#" data-map-link>
+                  <svg><use href="#icon-location"></use></svg>
+                  Ver localização
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="home-slide" style="--bg: url('assets/home-2.webp')">
+            <div class="slide-shade"></div>
+            <div class="shell slide-content">
+              <span class="eyebrow">Nossa trajetória</span>
+              <h1>Uma oficina construída com trabalho, confiança e dedicação.</h1>
+              <p>
+                Atendimento próximo, orientação clara e responsabilidade em cada etapa do cuidado com o veículo.
+              </p>
+              <div class="button-row">
+                <a class="btn btn-red" href="#sobre" data-nav-link="sobre">
+                  <svg><use href="#icon-wrench"></use></svg>
+                  Conhecer a oficina
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="home-slide" style="--bg: url('assets/home-3.webp')">
+            <div class="slide-shade"></div>
+            <div class="shell slide-content">
+              <span class="eyebrow">Diagnóstico responsável</span>
+              <h1>Identificamos o problema antes de indicar o serviço.</h1>
+              <p>
+                A ideia é evitar troca desnecessária de peças e orientar o cliente com honestidade.
+              </p>
+              <div class="button-row">
+                <a class="btn btn-red" href="#servicos" data-nav-link="servicos">
+                  <svg><use href="#icon-diagnostic"></use></svg>
+                  Ver serviços
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="home-slide" style="--bg: url('assets/home-4.webp')">
+            <div class="slide-shade"></div>
+            <div class="shell slide-content">
+              <span class="eyebrow">Manutenção preventiva</span>
+              <h1>Cuidar agora ajuda a evitar problemas maiores depois.</h1>
+              <p>
+                Revisões, freios, suspensão, óleo, filtros e itens essenciais para dirigir com mais segurança.
+              </p>
+              <div class="button-row">
+                <a class="btn btn-red" href="#" data-whatsapp data-service="Check-up preventivo">
+                  <svg><use href="#icon-phone"></use></svg>
+                  Consultar check-up
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="home-slide" style="--bg: url('assets/home-5.webp')">
+            <div class="slide-shade"></div>
+            <div class="shell slide-content">
+              <span class="eyebrow">Estrutura da oficina</span>
+              <h1>Espaço preparado para cuidar do seu veículo com atenção.</h1>
+              <p>
+                Uma rotina de oficina feita com organização, experiência e foco no serviço bem executado.
+              </p>
+              <div class="button-row">
+                <a class="btn btn-red" href="#sobre" data-nav-link="sobre">
+                  <svg><use href="#icon-car"></use></svg>
+                  Ver estrutura
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="home-slide" style="--bg: url('assets/home-6.webp')">
+            <div class="slide-shade"></div>
+            <div class="shell slide-content">
+              <span class="eyebrow">Atendimento transparente</span>
+              <h1>Você entende o que será feito antes de autorizar o serviço.</h1>
+              <p>
+                Diagnóstico claro, explicação objetiva e compromisso com a confiança do cliente.
+              </p>
+              <div class="button-row">
+                <a class="btn btn-red" href="#contato" data-nav-link="contato">
+                  <svg><use href="#icon-phone"></use></svg>
+                  Entrar em contato
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <button class="home-arrow home-arrow-prev" type="button" aria-label="Slide anterior" data-home-prev>
+            ‹
+          </button>
+          <button class="home-arrow home-arrow-next" type="button" aria-label="Próximo slide" data-home-next>
+            ›
+          </button>
+
+          <div class="home-dots" data-home-dots aria-label="Indicadores do carrossel inicial"></div>
+        </div>
+      </section>
+
+      <section class="page-view" id="page-servicos" data-page="servicos" aria-labelledby="servicos-title">
+        <div class="page-hero services-hero">
+          <div class="shell page-hero-content">
+            <span class="eyebrow">Serviços</span>
+            <h1 id="servicos-title">Serviços automotivos com diagnóstico claro.</h1>
+            <p>
+              Cada atendimento começa com avaliação responsável para indicar o caminho correto,
+              sem enrolação e sem troca desnecessária de peças.
+            </p>
+          </div>
+        </div>
+
+        <div class="shell content-block">
+          <div class="service-grid">
+            <article class="service-card">
+              <svg><use href="#icon-wrench"></use></svg>
+              <h2>Manutenção preventiva</h2>
+              <p>Cuidados essenciais para evitar problemas maiores e manter o veículo seguro no dia a dia.</p>
+              <a href="#" data-whatsapp data-service="Manutenção preventiva">Consultar serviço</a>
+            </article>
+            <article class="service-card">
+              <svg><use href="#icon-oil"></use></svg>
+              <h2>Troca de óleo e filtros</h2>
+              <p>Substituição de óleo, filtros e verificação dos principais itens de manutenção.</p>
+              <a href="#" data-whatsapp data-service="Troca de óleo e filtros">Consultar serviço</a>
+            </article>
+            <article class="service-card">
+              <svg><use href="#icon-car"></use></svg>
+              <h2>Revisão completa</h2>
+              <p>Análise geral do veículo para identificar desgastes, falhas e pontos que precisam de atenção.</p>
+              <a href="#" data-whatsapp data-service="Revisão completa">Consultar serviço</a>
+            </article>
+            <article class="service-card">
+              <svg><use href="#icon-brake"></use></svg>
+              <h2>Sistema de freios</h2>
+              <p>Verificação e manutenção dos componentes de freio para garantir mais segurança.</p>
+              <a href="#" data-whatsapp data-service="Sistema de freios">Consultar serviço</a>
+            </article>
+            <article class="service-card">
+              <svg><use href="#icon-suspension"></use></svg>
+              <h2>Suspensão</h2>
+              <p>Avaliação de ruídos, estabilidade, amortecedores, buchas e demais componentes.</p>
+              <a href="#" data-whatsapp data-service="Suspensão">Consultar serviço</a>
+            </article>
+            <article class="service-card">
+              <svg><use href="#icon-diagnostic"></use></svg>
+              <h2>Diagnóstico automotivo</h2>
+              <p>Identificação técnica de falhas para orientar o serviço correto.</p>
+              <a href="#" data-whatsapp data-service="Diagnóstico automotivo">Consultar serviço</a>
+            </article>
+            <article class="service-card">
+              <svg><use href="#icon-filter"></use></svg>
+              <h2>Injeção eletrônica</h2>
+              <p>Verificação do sistema de alimentação e funcionamento do motor.</p>
+              <a href="#" data-whatsapp data-service="Injeção eletrônica">Consultar serviço</a>
+            </article>
+            <article class="service-card">
+              <svg><use href="#icon-engine"></use></svg>
+              <h2>Motor</h2>
+              <p>Avaliação e manutenção de componentes ligados ao desempenho e funcionamento do motor.</p>
+              <a href="#" data-whatsapp data-service="Motor">Consultar serviço</a>
+            </article>
+            <article class="service-card">
+              <svg><use href="#icon-cooling"></use></svg>
+              <h2>Sistema de arrefecimento</h2>
+              <p>Cuidados com radiador, aditivos, mangueiras e temperatura do motor.</p>
+              <a href="#" data-whatsapp data-service="Sistema de arrefecimento">Consultar serviço</a>
+            </article>
+            <article class="service-card">
+              <svg><use href="#icon-battery"></use></svg>
+              <h2>Bateria e elétrica</h2>
+              <p>Testes em bateria, alternador e componentes elétricos.</p>
+              <a href="#" data-whatsapp data-service="Bateria e sistema elétrico">Consultar serviço</a>
+            </article>
+            <article class="service-card">
+              <svg><use href="#icon-trip"></use></svg>
+              <h2>Revisão antes de viagem</h2>
+              <p>Check-up preventivo para pegar a estrada com mais tranquilidade.</p>
+              <a href="#" data-whatsapp data-service="Revisão antes de viagem">Consultar serviço</a>
+            </article>
+            <article class="service-card">
+              <svg><use href="#icon-shield"></use></svg>
+              <h2>Avaliação geral</h2>
+              <p>Inspeção inicial para entender o estado do carro e orientar o melhor caminho.</p>
+              <a href="#" data-whatsapp data-service="Avaliação geral do veículo">Consultar serviço</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-view" id="page-avaliacoes" data-page="avaliacoes" aria-labelledby="avaliacoes-title">
+        <div class="page-hero reviews-hero">
+          <div class="shell page-hero-content">
+            <span class="eyebrow">Avaliações</span>
+            <h1 id="avaliacoes-title">O que os clientes dizem.</h1>
+            <p>
+              Depoimentos demonstrativos para apresentar o tom de atendimento. Avaliações reais podem
+              ser integradas futuramente por uma API oficial do Google.
+            </p>
+          </div>
+        </div>
+
+        <div class="shell review-layout">
+          <div class="review-carousel" data-review-carousel>
+            <article class="review-slide is-active">
+              <div class="review-avatar">CM</div>
+              <div class="stars" aria-label="5 estrelas">★★★★★</div>
+              <p>“Fui muito bem atendido, explicaram o problema do carro com clareza e resolveram tudo com rapidez.”</p>
+              <strong>Cliente Monteavaro</strong>
+            </article>
+            <article class="review-slide">
+              <div class="review-avatar">CO</div>
+              <div class="stars" aria-label="5 estrelas">★★★★★</div>
+              <p>“Atendimento honesto e serviço bem feito. Passa muita confiança.”</p>
+              <strong>Cliente da oficina</strong>
+            </article>
+            <article class="review-slide">
+              <div class="review-avatar">AL</div>
+              <div class="stars" aria-label="5 estrelas">★★★★★</div>
+              <p>“Levei meu carro para revisão e gostei muito da transparência no diagnóstico.”</p>
+              <strong>Atendimento local</strong>
+            </article>
+            <article class="review-slide">
+              <div class="review-avatar">MM</div>
+              <div class="stars" aria-label="5 estrelas">★★★★★</div>
+              <p>“Oficina organizada, atendimento direto e serviço de qualidade.”</p>
+              <strong>Cliente Monteavaro</strong>
+            </article>
+          </div>
+
+          <aside class="review-side">
+            <h2>Avaliações reais</h2>
+            <p>
+              Quando o perfil oficial estiver pronto, este espaço pode carregar comentários reais via
+              Google Business Profile ou Google Places.
+            </p>
+            <a class="btn btn-light" href="#" data-google-reviews>Ver avaliações no Google</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page-view" id="page-sobre" data-page="sobre" aria-labelledby="sobre-title">
+        <div class="page-hero about-hero">
+          <div class="shell page-hero-content">
+            <span class="eyebrow">Nossa trajetória</span>
+            <h1 id="sobre-title">Uma oficina construída com trabalho, confiança e dedicação.</h1>
+            <p>
+              Três gerações da família Monteavaro dedicadas à mecânica automotiva, com experiência,
+              estabilidade e confiança construídas todos os dias dentro da oficina.
+            </p>
+          </div>
+        </div>
+
+        <div class="shell content-block about-page-grid">
+          <article class="text-panel">
+            <h2>Sobre a Mecânica Automotiva Monteavaro</h2>
+            <p>
+              A Mecânica Automotiva Monteavaro carrega no nome uma história construída com tradição,
+              experiência e confiança. Somos a terceira geração de mecânicos da família Monteavaro,
+              dando continuidade a um trabalho passado de geração em geração, sempre com dedicação,
+              responsabilidade e cuidado em cada serviço realizado.
+            </p>
+            <p>
+              Na geração atual, já são mais de 30 anos de experiência no ramo automotivo, unindo
+              conhecimento técnico, prática de oficina e atendimento transparente. Além disso, estamos
+              há 11 anos no mesmo endereço, o que reforça nossa seriedade, estabilidade e compromisso
+              com cada cliente que confia seu veículo em nossas mãos.
+            </p>
+            <p>
+              Mais do que consertar carros, nosso objetivo é oferecer segurança, qualidade e tranquilidade,
+              mantendo a confiança de quem nos acompanha há anos e recebendo novos clientes com o mesmo
+              cuidado que sempre fez parte da família Monteavaro.
+            </p>
+          </article>
+
+          <article class="text-panel">
+            <h2>Serviços feitos na oficina</h2>
+            <div class="service-chip-grid">
+              <span>Revisões</span>
+              <span>Freios</span>
+              <span>Suspensão</span>
+              <span>Motor</span>
+              <span>Injeção eletrônica</span>
+              <span>Óleo e filtros</span>
+              <span>Arrefecimento</span>
+              <span>Sistema elétrico</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="shell content-block">
+          <div class="section-title">
+            <span class="eyebrow">Marcas atendidas</span>
+            <h2>Trabalhamos com diversas marcas</h2>
+            <p>Representação visual das principais marcas atendidas pela oficina.</p>
+          </div>
+
+          <div class="make-grid" aria-label="Marcas atendidas">
+            <span class="make-logo bowtie" aria-label="Chevrolet"></span>
+            <span class="make-logo vw" aria-label="Volkswagen">VW</span>
+            <span class="make-logo fiat" aria-label="Fiat">FIAT</span>
+            <span class="make-logo ford" aria-label="Ford">F</span>
+            <span class="make-logo renault" aria-label="Renault"></span>
+            <span class="make-logo peugeot" aria-label="Peugeot">P</span>
+            <span class="make-logo citroen" aria-label="Citroën"><i></i><i></i></span>
+            <span class="make-logo hyundai" aria-label="Hyundai">H</span>
+            <span class="make-logo toyota" aria-label="Toyota"><i></i></span>
+            <span class="make-logo honda" aria-label="Honda">H</span>
+            <span class="make-logo jeep" aria-label="Jeep">Jeep</span>
+            <span class="make-logo nissan" aria-label="Nissan">N</span>
+          </div>
+        </div>
+
+        <div class="shell content-block location-panel">
+          <div>
+            <span class="eyebrow">Localização</span>
+            <h2>Rua Eugênio Portela, 1180</h2>
+            <p>Barreiros, São José, Santa Catarina. Use o botão para abrir a rota no Google Maps.</p>
+            <div class="button-row">
+              <a class="btn btn-red" href="#" data-map-link>
+                <svg><use href="#icon-location"></use></svg>
+                Abrir localização
+              </a>
+              <a class="btn btn-light" href="#" data-whatsapp>
+                <svg><use href="#icon-phone"></use></svg>
+                Tirar dúvida
+              </a>
+            </div>
+          </div>
+          <iframe
+            title="Mapa da Mecânica Monteavaro"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Rua%20Eug%C3%AAnio%20Portela%2C%201180%2C%20Barreiros%2C%20S%C3%A3o%20Jos%C3%A9%2C%20Santa%20Catarina&output=embed"
+            data-map-frame
+          ></iframe>
+        </div>
+      </section>
+
+      <section class="page-view" id="page-duvidas" data-page="duvidas" aria-labelledby="duvidas-title">
+        <div class="page-hero faq-hero">
+          <div class="shell page-hero-content">
+            <span class="eyebrow">Dúvidas frequentes</span>
+            <h1 id="duvidas-title">Respostas rápidas para dúvidas comuns de oficina.</h1>
+            <p>
+              Perguntas frequentes sobre orçamento, agendamento, revisão, peças e prazos de serviço.
+            </p>
+          </div>
+        </div>
+
+        <div class="shell content-block faq-list">
+          <article class="faq-item">
+            <button type="button" aria-expanded="false">Preciso agendar horário?<span>+</span></button>
+            <div class="faq-answer">
+              <p>Sim. O ideal é chamar no WhatsApp para verificar disponibilidade e organizar melhor o atendimento.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button type="button" aria-expanded="false">Vocês fazem orçamento?<span>+</span></button>
+            <div class="faq-answer">
+              <p>Sim. Em alguns casos, é necessário avaliar o veículo presencialmente para identificar o problema corretamente.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button type="button" aria-expanded="false">A revisão preventiva vale a pena?<span>+</span></button>
+            <div class="faq-answer">
+              <p>Vale. Ela ajuda a evitar problemas maiores, aumenta a segurança e pode reduzir gastos com manutenção corretiva.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button type="button" aria-expanded="false">O carro pode sair no mesmo dia?<span>+</span></button>
+            <div class="faq-answer">
+              <p>Depende do serviço, do diagnóstico e da disponibilidade das peças. A previsão é informada após a avaliação.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button type="button" aria-expanded="false">Posso levar minhas próprias peças?<span>+</span></button>
+            <div class="faq-answer">
+              <p>Essa política deve ser confirmada diretamente com a oficina, pois depende do tipo de serviço e da peça.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button type="button" aria-expanded="false">Quando devo revisar freios e suspensão?<span>+</span></button>
+            <div class="faq-answer">
+              <p>Quando houver ruídos, vibração, perda de estabilidade, pedal diferente ou antes de viagens longas. Também é recomendado revisar periodicamente.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button type="button" aria-expanded="false">A luz da injeção acendeu. Posso continuar andando?<span>+</span></button>
+            <div class="faq-answer">
+              <p>O ideal é fazer um diagnóstico o quanto antes. Continuar rodando pode agravar falhas dependendo do problema.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page-view" id="page-contato" data-page="contato" aria-labelledby="contato-title">
+        <div class="page-hero contact-hero">
+          <div class="shell page-hero-content">
+            <span class="eyebrow">Contato</span>
+            <h1 id="contato-title">Fale com a Mecânica Monteavaro.</h1>
+            <p>Agende atendimento, tire dúvidas ou abra a localização da oficina.</p>
+          </div>
+        </div>
+
+        <div class="shell content-block contact-page-grid">
+          <article class="contact-panel">
+            <h2>Atendimento</h2>
+            <div class="contact-list">
+              <p><strong>WhatsApp</strong><span data-phone-label>(48) 99193-3752</span></p>
+              <p><strong>Instagram</strong><a href="#" data-instagram>@mecanicamonteavaro</a></p>
+              <p><strong>Endereço</strong><span data-address>Rua Eugênio Portela, 1180, Barreiros, São José, Santa Catarina</span></p>
+            </div>
+            <div class="button-row">
+              <a class="btn btn-red" href="#" data-whatsapp>
+                <svg><use href="#icon-phone"></use></svg>
+                Chamar no WhatsApp
+              </a>
+              <a class="btn btn-light" href="#" data-map-link>
+                <svg><use href="#icon-location"></use></svg>
+                Abrir localização
+              </a>
+            </div>
+          </article>
+
+          <article class="contact-panel">
+            <h2>Horários</h2>
+            <ul class="info-list">
+              <li><span>Segunda a quinta</span><strong>08h às 12h e 13h30 às 18h</strong></li>
+              <li><span>Sexta-feira</span><strong>08h às 12h e 13h30 às 16h</strong></li>
+              <li><span>Sábado</span><strong>Fechado / sem expediente</strong></li>
+              <li><span>Domingo</span><strong>Fechado / sem expediente</strong></li>
+            </ul>
+            <h2>Pagamento</h2>
+            <div class="payment-list">
+              <span><svg><use href="#icon-payment"></use></svg> Pix</span>
+              <span><svg><use href="#icon-payment"></use></svg> Dinheiro</span>
+              <span><svg><use href="#icon-card"></use></svg> Débito</span>
+              <span><svg><use href="#icon-card"></use></svg> Crédito</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>Mecânica Monteavaro — serviços automotivos com confiança, qualidade e transparência.</p>
+        <span>© 2026 Mecânica Monteavaro. Site desenvolvido por VM Social Media.</span>
+      </div>
+    </footer>
+
+    <a class="wilson-whatsapp" href="#" aria-label="Tire sua dúvida pelo WhatsApp" data-whatsapp data-wilson>
+      <span class="wilson-balloon">Tire sua dúvida</span>
+      <img src="assets/wilson-boneco.png" alt="" />
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>

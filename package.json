@@ -1,0 +1,10 @@
+{
+  "name": "mecanica-monteavaro-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/verify.mjs",
+    "test": "node scripts/verify.mjs"
+  }
+}
